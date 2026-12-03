@@ -1,5 +1,5 @@
 # Rhythm Translator
-
+<video src="https://raw.githubusercontent.com/GeralPink123/rhythm-translator/main/video-readme/rhythm-translator-demo-v3.mp4" width="360" controls></video>
 Paste a rhythm pattern in one genre. Get it back in another genre. With rules you can read.
 
 There is no tool that does this. Search GitHub for "drum pattern translator" and you get zero results. The topic is empty. Everything close to it is a neural network that will not tell you why it changed a note, or a generator that will not take your pattern at all.
