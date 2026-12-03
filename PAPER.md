@@ -78,18 +78,18 @@ Las reglas, con los BPM que yo decidí. Rejilla de 16 pasos, base cero. X es ace
 |---|---|---|
 | Dembow | 110 | bombo [0, 4, 8, 12] + caja [3, 6, 11, 14] (tresillo 3+3+2) |
 | Perreo | 92 | el rim lleva el dembow [3, 6, 11, 14]; boom 808 en [0, 8] |
-| Salsa 2-3 | 88 a 94 | clave [4, 8] + [16, 22, 28]; tumbao de conga [12, 14] |
-| Salsa 3-2 | 88 a 94 | clave [0, 6, 12] + [20, 24]; cáscara de timbal |
-| Son | 90 | clave 2-3 + martillo de bongó con fantasmas |
-| Mambo | 112 a 120 | campana de mambo + cencerro en [0, 8] |
+| Salsa 2-3 | 185 | clave [4, 8] + [16, 22, 28]; tumbao de conga [12, 14] |
+| Salsa 3-2 | 185 | clave [0, 6, 12] + [20, 24]; cáscara de timbal |
+| Son | 120 | clave 2-3 + martillo de bongó con fantasmas |
+| Mambo | 190 | campana de mambo + cencerro en [0, 8] |
 | Chachachá | 118 | güiro cha-cha-chá en [12, 14] |
-| Bomba sicá | 94 a 102 | cuá + buleador [0, 6, 8, 14] + quinto |
-| Bomba yubá | 98 | 6/8, 24 pasos; tumba [0, 3, 6, 9] |
-| Plena | 112 a 120 | seguidor [0, 6, 8, 14] + punteador [2, 6, 10, 14] + requinto [0, 3, 6] |
-| Merengue | 160 | güira X.xx + tambora [4, 12, 14] |
-| Bachata | 124 | martillo en corcheas [0, 2, 4, 6, 8, 10, 12, 14]; grave en [12], slap en [14] |
+| Bomba sicá | 104 | cuá + buleador [0, 6, 8, 14] + quinto |
+| Bomba yubá | 96 | 6/8, 24 pasos; tumba [0, 3, 6, 9] |
+| Plena | 108 | seguidor [0, 6, 8, 14] + punteador [2, 6, 10, 14] + requinto [0, 3, 6] |
+| Merengue | 158 | güira X.xx + tambora [4, 12, 14] |
+| Bachata | 120 | martillo en corcheas [0, 2, 4, 6, 8, 10, 12, 14]; grave en [12], slap en [14] |
 | Cumbia | 96 | guacharaca X.xx + llamador [4, 12] |
-| Soca | 130 a 138 | bombo en los 4 tiempos + caja [4, 12] + hierro X.xx |
+| Soca | 140 | bombo en los 4 tiempos + caja [4, 12] + hierro X.xx |
 
 Hay atajos que sirven para construir sin repetir trabajo. El patrón de güiro y guacharaca X.xx, pasos [0, 2, 3, 4, 6, 7, 8, 10, 11, 12, 14, 15], es el mismo en salsa, mambo, cumbia, merengue y bachata. El tumbao de conga, pasos [12, 14] más tumba en [14], es el mismo en salsa, mambo, son y chachachá.
 
@@ -99,13 +99,13 @@ Primero, la clave de salsa 3-2 es [0, 6, 12] más [20, 24], en dos compases. No 
 
 Segundo, el martillo de bachata son corcheas derechas [0, 2, 4, 6, 8, 10, 12, 14], con grave en [12] y slap en [14]. No [3, 7, 11, 15].
 
-Tercero, la tambora de merengue es [4, 12, 14], no [0, 8]. El BPM de la demo de coqui es 128, pero yo lo subí a 160.
+Tercero, la tambora de merengue es [4, 12, 14], no [0, 8]. El BPM de la demo de coqui es 128, pero yo lo subí a 158.
 
 Cuarto, la plena es parcial. El 3+3+2 solo aparece en el requinto [0, 3, 6]. No hay un solo pandero, son tres tambores trabajando juntos. La cumbia también es parcial. El llamador es [4, 12], sin el 8, y la guacharaca no son 16avos parejos sino el patrón X.xx.
 
 ## La bomba yubá
 
-La yubá ya está resuelta. La puse a 98 BPM. Es el punto dulce, con aire para el balanceo sin perder pegada urbana. La vuelta es de 8 compases. Los primeros cuatro son hipnóticos y constantes. Del cinco al ocho va la misma base con una variación pequeña de acento en el hi-hat y el shaker, y con espacio abierto para que el quinto responda.
+La yubá ya está resuelta. La puse a 96 BPM. Es el punto dulce, con aire para el balanceo sin perder pegada urbana. La vuelta es de 8 compases. Los primeros cuatro son hipnóticos y constantes. Del cinco al ocho va la misma base con una variación pequeña de acento en el hi-hat y el shaker, y con espacio abierto para que el quinto responda.
 
 El patrón va por capa, en 16 pasos. La base es B y C en 1, 9, 5 y 13. El motor son los tambores en 16avos. La respuesta es el quinto en 14 y 15, o en 7 y 8. El peso es el 808 en 1 y 9, con el paso de 8 a 9. El giro es el fill del compás 8, en 13, 14, 15 y 16.
 
@@ -141,7 +141,7 @@ La mejor referencia de requinto que encontré es un video de Emmanuel Santana, d
 
 ## La demo
 
-La demo ya existe y ya funciona. Es un solo archivo HTML, cero dependencias, con sonidos sintetizados en el navegador, sin samples, en español. La actualicé a 110 BPM y la envié por correo el 24 de noviembre a las 7:17 de la mañana. Todavía no la he oído con calma. Cuando la oiga, yo digo si suena a dembow de verdad. Eso no lo decide nadie más.
+La demo ya existe y ya funciona. Es un solo archivo HTML, cero dependencias, con sonidos sintetizados en el navegador, sin samples, en español. La actualicé a 110 BPM y la envié por correo el 24 de noviembre a las 7:17 de la mañana. Ya la oí con calma. Los 16 géneros fueron aprobados por mi oído el 29 de noviembre de 2026, y la unión v2.35 — sicá con cuá y maraca, yuba con mambo — fue aprobada el 3 de diciembre de 2026. Eso lo decide mi oído.
 
 Qué hace. Primero el original: trap a 140 BPM. Bombo 808 suelto en [0, 7, 10], caja sola en el paso 8, hi-hat en los 16 pasos y hi-hat abierto en [2, 10]. Tiene botón para tocarlo.
 
@@ -171,13 +171,13 @@ El camino mínimo para construirlo, en siete pasos: rejilla de 16 pasos con play
 
 ## Qué falta
 
-Tres cosas. Y las digo sin adornar.
+Dos cosas. Y las digo sin adornar.
 
-Primero, que yo oiga la demo a 110 y diga si suena a dembow de verdad. Está enviada desde el 24 de noviembre a las 7:17 de la mañana. Falta mi oído.
+Primero, los sonidos. Decidir si se graban los siete que no existen. Seis de siete se pueden armar con lo que ya hay. La tambora no tiene nada.
 
-Segundo, los sonidos. Decidir si se graban los siete que no existen. Seis de siete se pueden armar con lo que ya hay. La tambora no tiene nada.
+Segundo, las tres capas a la vez. Decidir si la app deja sonar tres géneros juntos. Eso queda para la próxima versión, después de GitHub.
 
-Tercero, construir la app. La rejilla, el selector de género, el motor de reglas y exportar MIDI y WAV.
+Ya cumplido: oí la demo a 110 y dije que suena a dembow de verdad. Los 16 géneros fueron aprobados por mi oído el 29 de noviembre de 2026 y la unión v2.35 fue aprobada el 3 de diciembre de 2026. Y la app ya está construida: la v2.35, con la rejilla, el selector de género, el motor de reglas y la exportación a MIDI y WAV. 240 de 240 pares layeran.
 
 ## Fuentes
 
@@ -186,7 +186,7 @@ Tercero, construir la app. La rejilla, el selector de género, el motor de regla
 - Desarme de Magenta: rea-magenta-kilo-analisis.md y rea-magenta-directo.md.
 - Reglas latinas: reglas-latinas-coqui-fm1.md, del repo https://github.com/saulofilho/coqui-fm1 (GPL-3.0, estudiar, no copiar código).
 - La bomba yubá en 6/8: alternativa-bomba-yuba-6-8.md.
-- Demo: demo/index.html, actualizada a 110 BPM el 24 de noviembre de 2026.
+- Demo: traductor-demo/index.html, actualizada a 110 BPM el 24 de noviembre de 2026.
 - Repo público: https://github.com/GeralPink123/rhythm-translator
 
 ---
