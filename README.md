@@ -1,4 +1,5 @@
-# Rhythm Translator
+[Pruébalo en vivo](https://geralpink123.github.io/rhythm-translator/)
+[Dale una estrellita](https://github.com/GeralPink123/rhythm-translator)# Rhythm Translator
 <video src="https://raw.githubusercontent.com/GeralPink123/rhythm-translator/main/video-readme/rhythm-translator-demo-v3.mp4" width="360" controls></video>
 Paste a rhythm pattern in one genre. Get it back in another genre. With rules you can read.
 
