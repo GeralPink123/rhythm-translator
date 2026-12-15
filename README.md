@@ -9,10 +9,10 @@ This one is different on purpose. No AI in the cloud. No black box. Every transl
 
 ## Where it is now
 
-The v2.35 is ready. What exists today:
+The v2.36 is ready. What exists today:
 
 - The paper, in Spanish: [PAPER.md](PAPER.md). It explains the gap, the rules, and what is still missing. Written by the author, in first person.
-- The full app: [app-v2.35.html](app-v2.35.html). 16 genres approved by the author's ear, 240 of 240 pairs layer together, sicá with cuá and maraca.
+- The full app: [app-v2.36.html](app-v2.36.html). 16 genres approved by the author's ear, 240 of 240 pairs layer together, sicá with cuá and maraca.
 - A working demo: [demo/index.html](demo/index.html). Trap at 140 BPM translated to dembow at 110 BPM. One file, no dependencies, sound made in the browser.
 
 ## What it will do
