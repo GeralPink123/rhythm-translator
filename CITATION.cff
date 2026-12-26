@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use Rhythm Translator, please cite it as below."
+title: "Rhythm Translator — Traductor de Ritmos"
+authors:
+  - family-names: "Pink"
+    given-names: "Geral"
+version: "2.37"
+date-released: "2026-12-15"
+url: "https://github.com/GeralPink123/rhythm-translator"
+license: MIT
+abstract: "Like Google Translate, but for rhythms: paste or draw a drum pattern in one of 16 Latin & Caribbean genres and get it back in another, with readable rules. Free drum machine / step sequencer in the browser (Web Audio, no account, no install)."
+keywords:
+  - drum machine
+  - step sequencer
+  - Web Audio
+  - Afro-Caribbean
+  - plena
+  - bomba
+  - soca
